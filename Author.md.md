@@ -1,6 +1,6 @@
 # About the author
 
-<img src="../assets/ciprian-stefan-plesca.jpg" alt="Ciprian Ștefan Pleșca" width="220" />
+
 
 ## Ciprian Ștefan Pleșca
 
